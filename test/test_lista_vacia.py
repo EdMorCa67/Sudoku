@@ -1,0 +1,4 @@
+
+
+lista_vacia = [[]]
+
